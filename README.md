@@ -46,4 +46,4 @@ License: MIT
 
 
 ## Dashboard screenshots
-[View Dashboard Screenshot](dashboard%20screenshot/dashboard.png)
+[View Dashboard Screenshot](dashboard%20screenshot)
