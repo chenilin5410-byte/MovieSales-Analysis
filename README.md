@@ -3,10 +3,10 @@ What Drives Box-Office Success?
 
 ## Contributors
 
-| I-Lin Chen(Team Lead) | [@chenilin5410-byte](https://github.com/chenilin5410-byte) |
-| Adedolapo Ekundayo |
-| Max Liu | [@liu00750](https://github.com/liu00750) |
-| Rufus Raju | [@rufusraju](https://github.com/rufusraju) |
+| I-Lin Chen(Team Lead) | [@chenilin5410-byte](https://github.com/chenilin5410-byte) |  
+| Adedolapo Ekundayo |  
+| Max Liu | [@liu00750](https://github.com/liu00750) |  
+| Rufus Raju | [@rufusraju](https://github.com/rufusraju) |  
 
 ## Introduction
 This report analyses which factors contribute to a movie’s commercial success. Box-office revenue and production budget are used as the two main indicators, and each is compared with factors such as budget size, genre, release year, MPAA rating, theatre count, and domestic versus international markets to see how these factors relate to box-office performance and profitability.
@@ -46,3 +46,4 @@ License: MIT
 
 
 ## Dashboard screenshots
+[View Dashboard Screenshot](dashboard%20screenshot/dashboard.png)
